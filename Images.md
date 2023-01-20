@@ -1,4 +1,4 @@
 Welcome to the minetest-worldmapper wiki!
-![example_map](https://user-images.githubusercontent.com/7910828/154993848-744bd8f6-782e-4048-8f8d-3871e53cdc0a.png)
-![map_big](https://user-images.githubusercontent.com/7910828/154993962-51475253-4eed-4d5a-8427-694949423a9d.png)
+![example_map](https://user-images.githubusercontent.com/7910828/213735727-8a414eaa-9f0b-4fa6-be28-72ef843db08a.png)
+![map_big](https://user-images.githubusercontent.com/7910828/213735504-565507f6-1140-4ebd-904f-2f37a3d1a1db.png)
 
